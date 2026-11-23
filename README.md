@@ -14,3 +14,4 @@ My solutions to [LeetCode](https://leetcode.com/) problems.
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | C# | [Solution.cs](0049-group-anagrams/Solution.cs) · [Solution2.cs](0049-group-anagrams/Solution2.cs) |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | C# | [Solution.cs](0347-top-k-frequent-elements/Solution.cs) · [Solution2.cs](0347-top-k-frequent-elements/Solution2.cs) |
 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | C# | [Solution.cs](0053-maximum-subarray/Solution.cs) |
+| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | C# | [Solution.cs](0020-valid-parentheses/Solution.cs) |
