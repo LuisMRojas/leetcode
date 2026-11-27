@@ -18,3 +18,4 @@ My solutions to [LeetCode](https://leetcode.com/) problems.
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | C# | [Solution.cs](0238-product-of-array-except-self/Solution.cs) |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | C# | [Solution.cs](0704-binary-search/Solution.cs) |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | C# | [Solution.cs](0011-container-with-most-water/Solution.cs) |
+| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | C# | [Solution.cs](0003-longest-substring-without-repeating-characters/Solution.cs) |
