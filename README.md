@@ -21,3 +21,4 @@ My solutions to [LeetCode](https://leetcode.com/) problems.
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | C# | [Solution.cs](0003-longest-substring-without-repeating-characters/Solution.cs) |
 | 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | C# | [Solution.cs](0141-linked-list-cycle/Solution.cs) |
 | 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | C# | [Solution.cs](0206-reverse-linked-list/Solution.cs) |
+| 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | C# | [Solution.cs](0021-merge-two-sorted-lists/Solution.cs) |
